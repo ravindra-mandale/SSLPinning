@@ -56,6 +56,7 @@ class MainActivity : AppCompatActivity() {
                 }
             } catch (e: Exception) {
                 e.printStackTrace()
+                Log.e("API_Exception", "api exception")
             }
         }
     }
